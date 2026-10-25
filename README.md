@@ -1,5 +1,3 @@
-# Two-Factor-Authentication-using-RFID-and-Facial-Recognition
-
 # Intelligent IoT-Based Two-Factor Authentication System Using RFID and Facial Recognition
 
 A secure access-control project that combines **RFID-based identification** with **facial recognition** to strengthen authentication for restricted areas such as strong rooms.
