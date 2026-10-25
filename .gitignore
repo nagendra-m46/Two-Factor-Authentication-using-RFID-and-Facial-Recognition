@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Visual Studio user-specific file
+*.suo
+.vs/
+*.user
+
+# Build output
+**/bin/
+**/obj/
+**/Debug/
+**/Release/
+
+# Local database credentials
+**/dbconfig.json
+**/.env
+**/.env.*

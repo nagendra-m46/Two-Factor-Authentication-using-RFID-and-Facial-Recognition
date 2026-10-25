@@ -1,0 +1,22 @@
+# Build output
+bin/
+obj/
+Debug/
+Release/
+
+# Visual Studio user files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# macOS files
+.DS_Store
+
+# Local secrets
+.env
+.env.*
+!.env.example
+
+dbconfig.json
